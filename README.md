@@ -55,7 +55,7 @@ My research goal is to build AI systems that remain useful outside a single cont
    *Applied Sciences*, 2026. [DOI](https://doi.org/10.3390/app16125764)
 
 2. **WBC YOLO-ViT: 2-Way 2-Stage White Blood Cell Detection and Classification with a Combination of YOLOv5 and Vision Transformer**
-   *Computers in Biology and Medicine*, 2024. [DOI](https://doi.org/10.1016/j.compbiomed.2024.107875)
+   *Computers in Biology and Medicine*, 2024. [DOI](https://doi.org/10.1016/j.compbiomed.2023.107875)
 
 3. **Diffusion-based Wasserstein Generative Adversarial Network for Blood Cell Image Augmentation**
    *Engineering Applications of Artificial Intelligence*, 2024. [DOI](https://doi.org/10.1016/j.engappai.2024.108221)
