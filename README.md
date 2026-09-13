@@ -74,6 +74,7 @@ My research goal is to build AI systems that remain useful outside a single cont
 |---|---:|---|
 | **Domain Adaptation in Medical AI** | 2026 - Present | Transfer learning and domain adaptation methods for robust medical AI across clinical sites. |
 | **Medical Report Generator** | 2026 - Present | Multimodal clinical report generation for blood-smear analysis and decision-support workflows. |
+| **Project LITE: Light-based Salmonella Detection** | 2026, completed | FLOuRISH group innovation project proposing a rinsable fluorescence sensor spray for early Salmonella screening on plants, with my contribution focused on AI-based before/after image comparison, hotspot detection, signal scoring, and PASS/HOLD/ISOLATE decision support. |
 | **Matokeo Yangu** | 2026, completed | Bilingual platform helping Tanzanian students check exam results and receive AI-guided university and career advice. |
 | **WBC Detection & Classification** | 2021.09 - 2024, completed | Automated white blood cell detection, counting, and classification using YOLO and Vision Transformers. |
 
