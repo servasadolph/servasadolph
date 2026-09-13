@@ -102,6 +102,17 @@ Developing medical AI systems for blood-cell image analysis, domain adaptation, 
 
 ---
 
+## Global Entrepreneurship & Recognition
+
+**FLOuRISH Academic Entrepreneurship Global Program 2026 in Japan**<br>
+Tokyo University of Agriculture and Technology, Japan | September 6-11, 2026<br>
+Completed the international FLOuRISH Academic Entrepreneurship Global Program focused on transforming economies and societies with bio-science and technology.
+
+**Interdisciplinary Innovation Award**<br>
+Received during the FLOuRISH Academic Entrepreneurship Global Program 2026 in Japan.
+
+---
+
 ## Technical Areas
 
 <p align="center">
