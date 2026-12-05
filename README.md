@@ -12,8 +12,8 @@
   <a href="https://servasadolph.github.io/cv-viewer/">
     <img src="https://img.shields.io/badge/CV-View%20CV-5a5f5b?style=flat-square" alt="View CV">
   </a>
-  <a href="mailto:servasadolph@sch.ac.kr">
-    <img src="https://img.shields.io/badge/University%20Email-servasadolph%40sch.ac.kr-1f3b45?style=flat-square&logo=gmail&logoColor=white" alt="University email">
+  <a href="mailto:servasadolph@gmail.com">
+    <img src="https://img.shields.io/badge/Email-servasadolph%40gmail.com-1f3b45?style=flat-square&logo=gmail&logoColor=white" alt="Email">
   </a>
   <a href="https://scholar.google.com/citations?user=LCd83TUAAAAJ">
     <img src="https://img.shields.io/badge/Google%20Scholar-Research-4285F4?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar">
@@ -32,7 +32,7 @@
 
 I am a PhD researcher in the Department of Future Convergence Technology / Big Data Engineering at Soonchunhyang University, South Korea, developing robust AI systems for healthcare. My primary research focuses on domain adaptation for medical imaging, helping models generalize across hospitals, imaging devices, clinical environments, and patient populations.
 
-I also work on multimodal clinical report generation and grounded LLM/RAG systems, with a long-term interest in practical healthcare tools for Tanzania and other low-resource settings.
+I also work on multimodal clinical report generation and grounded LLM/RAG systems. My long-term goal is to build practical, trustworthy AI tools for Tanzania and other low-resource settings.
 
 ---
 
@@ -40,7 +40,7 @@ I also work on multimodal clinical report generation and grounded LLM/RAG system
 
 | Area | Status | Focus |
 |---|---:|---|
-| **Domain Adaptation in Medical AI** | 2026 - Present | Generalizing medical imaging and healthcare models across hospitals, clinical sites, imaging protocols, and patient populations. |
+| **Domain Adaptation in Medical AI** | 2023 - Present | Generalizing medical imaging and healthcare models across hospitals, clinical sites, imaging protocols, and patient populations. |
 | **Multimodal Report Generation for Blood Smear Analysis** | 2026 - Present | Building systems that read microscopy blood-smear images and generate structured clinical reports using attention mechanisms and language models. |
 
 ## Completed Research Work
@@ -77,7 +77,7 @@ I also work on multimodal clinical report generation and grounded LLM/RAG system
 
 | Project | Status | Summary |
 |---|---:|---|
-| **Domain Adaptation in Medical AI** | 2026 - Present | Transfer learning and domain adaptation methods for robust medical AI across clinical sites. |
+| **Domain Adaptation in Medical AI** | 2023 - Present | Transfer learning and domain adaptation methods for robust medical AI across clinical sites. |
 | **Medical Report Generator** | 2026 - Present | Multimodal clinical report generation for blood-smear analysis and decision-support workflows. |
 | **Project LITE: Light-based Identification of Targeted Salmonella for Early Detection** | 2026, completed | FLOuRISH team project proposing a rinsable DNA-aptamer fluorescence spray for early Salmonella screening on tomato plants. My contribution was designing the proposed image-analysis workflow for before/after comparison, hotspot detection, signal scoring, and PASS/HOLD/ISOLATE decision support. |
 | **Matokeo Yangu** | 2026, completed | Bilingual platform helping Tanzanian students check exam results and receive AI-guided university and career advice. |
@@ -131,14 +131,14 @@ Received during the FLOuRISH Academic Entrepreneurship Global Program 2026 in Ja
 
 <p align="center">
   <a href="https://servasadolph.github.io">Portfolio</a> |
-  <a href="mailto:servasadolph@sch.ac.kr">University Email</a> |
   <a href="mailto:servasadolph@gmail.com">Email</a> |
+  <a href="mailto:servasadolph@sch.ac.kr">University Email</a> |
   <a href="https://scholar.google.com/citations?user=LCd83TUAAAAJ">Google Scholar</a> |
   <a href="https://orcid.org/0009-0008-8415-2787">ORCID</a> |
   <a href="https://linkedin.com/in/servas-adolph-tarimo-66494066">LinkedIn</a> |
   <a href="https://github.com/servasadolph">GitHub</a> |
   <a href="https://www.instagram.com/servasadolph/">Instagram</a> |
-  <a href="https://twitter.com/servasadolph">X/Twitter</a> |
+  <a href="https://x.com/servasadolph">X</a> |
   <a href="https://www.youtube.com/@servasadolph">YouTube</a>
 </p>
 
