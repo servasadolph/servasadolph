@@ -34,6 +34,8 @@ I am a PhD researcher in the Department of Future Convergence Technology / Big D
 
 I also work on multimodal clinical report generation and grounded LLM/RAG systems. My long-term goal is to build practical, trustworthy AI tools for Tanzania and other low-resource settings.
 
+*For [publications](https://servasadolph.github.io/publications/), education, experience, awards, and detailed project information, visit my [portfolio](https://servasadolph.github.io).*
+
 ---
 
 ## Current Research Focus
@@ -43,34 +45,6 @@ I also work on multimodal clinical report generation and grounded LLM/RAG system
 | **Domain Adaptation in Medical AI** | 2023 - Present | Generalizing medical imaging and healthcare models across hospitals, clinical sites, imaging protocols, and patient populations. |
 | **Multimodal Report Generation for Blood Smear Analysis** | 2026 - Present | Building systems that read microscopy blood-smear images and generate structured clinical reports using attention mechanisms and language models. |
 
-## Completed Research Work
-
-| Area | Period | Focus |
-|---|---:|---|
-| **AI Systems with LLMs and RAG** | 2026, completed | Retrieval-augmented systems that keep AI answers grounded in verified data, including Matokeo Yangu for Tanzanian academic guidance. |
-| **Blood Cell Classification & Domain Adaptation** | 2021.09 - 2024, completed | White blood cell detection and classification across clinical settings using YOLO, Vision Transformers, augmentation, and domain adaptation methods. |
-
----
-
-## Selected Publications
-
-[View the full publication list on my portfolio](https://servasadolph.github.io/publications/)
-
-1. **Pancreas Segmentation Using a Two-Stage Pipeline of Faster R-CNN and TransUNet**
-   *Applied Sciences*, 2026. [DOI](https://doi.org/10.3390/app16125764)
-
-2. **WBC YOLO-ViT: 2-Way 2-Stage White Blood Cell Detection and Classification with a Combination of YOLOv5 and Vision Transformer**
-   *Computers in Biology and Medicine*, 2024. [DOI](https://doi.org/10.1016/j.compbiomed.2023.107875)
-
-3. **Diffusion-based Wasserstein Generative Adversarial Network for Blood Cell Image Augmentation**
-   *Engineering Applications of Artificial Intelligence*, 2024. [DOI](https://doi.org/10.1016/j.engappai.2024.108221)
-
-4. **Adapting YOLO-ViT for Differential Diagnosis of Myelodysplastic Syndromes and Normal Blood Cell**
-   *Proceedings of the Korea Society of Computer and Information Conference*, 2024.
-
-5. **White Blood Cell Detection and Classification using YOLOv5 with Hybrid ResNet50-VGG16-SVM**
-   *6th International Conference on ICT for Smart Health & Home*, 2022.
-
 ---
 
 ## Projects
@@ -79,43 +53,9 @@ I also work on multimodal clinical report generation and grounded LLM/RAG system
 |---|---:|---|
 | **Domain Adaptation in Medical AI** | 2023 - Present | Transfer learning and domain adaptation methods for robust medical AI across clinical sites. |
 | **Medical Report Generator** | 2026 - Present | Multimodal clinical report generation for blood-smear analysis and decision-support workflows. |
-| **Project LITE: Light-based Identification of Targeted Salmonella for Early Detection** | 2026, completed | FLOuRISH team project proposing a rinsable DNA-aptamer fluorescence spray for early Salmonella screening on tomato plants. My contribution was designing the proposed image-analysis workflow for before/after comparison, hotspot detection, signal scoring, and PASS/HOLD/ISOLATE decision support. |
+| **Project LITE: Light-based Identification of Targeted Salmonella for Early Detection** | 2026, completed | FLOuRISH team project proposing a rinsable DNA-aptamer fluorescence spray for early Salmonella screening on tomato plants, which received the Interdisciplinary Innovation Award. My contribution was designing the proposed image-analysis workflow for before/after comparison, hotspot detection, signal scoring, and PASS/HOLD/ISOLATE decision support. |
 | **Matokeo Yangu** | 2026, completed | Bilingual platform helping Tanzanian students check exam results and receive AI-guided university and career advice. |
 | **WBC Detection & Classification** | 2021.09 - 2024, completed | Automated white blood cell detection, counting, and classification using YOLO and Vision Transformers. |
-
----
-
-## Education
-
-**Ph.D. Student, Future Convergence Technology / Big Data Engineering**<br>
-Soonchunhyang University, South Korea | 2023.09 - Present<br>
-Advisor: Prof. Woo Ji-Young | Lab: Advanced Data Mining Lab (ADM Lab)
-
-**M.Sc. Big Data Engineering**<br>
-Soonchunhyang University, South Korea | 2021.09 - 2023.08<br>
-Dissertation: *WBC YOLO-ViT: 2-Way 2-Stage White Blood Cell Detection and Classification with a Combination of YOLOv5 and Vision Transformer*
-
-**B.Sc. Computer Engineering & Information Technology**<br>
-United African University of Tanzania | 2017.01 - 2020.08
-
----
-
-## Work Experience
-
-**Research Assistant**<br>
-Advanced Data Mining Lab (ADM Lab), Soonchunhyang University | 2021.09 - Present<br>
-Developing medical AI systems for blood-cell image analysis, domain adaptation, multimodal report generation, and RAG-based clinical decision-support workflows with Prof. Woo Ji-Young.
-
----
-
-## Global Entrepreneurship & Recognition
-
-**FLOuRISH Academic Entrepreneurship Global Program 2026 in Japan**<br>
-Tokyo University of Agriculture and Technology, Japan | September 6-11, 2026<br>
-Completed the international FLOuRISH Academic Entrepreneurship Global Program focused on transforming economies and societies with bio-science and technology.
-
-**Interdisciplinary Innovation Award**<br>
-Received during the FLOuRISH Academic Entrepreneurship Global Program 2026 in Japan.
 
 ---
 
