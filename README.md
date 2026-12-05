@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:f4f3ee,55:b1ada1,100:0d1b2a&height=210&section=header&text=Servas%20Adolph&fontSize=52&fontColor=0d1b2a&animation=fadeIn&fontAlignY=36&desc=PhD%20Researcher%20in%20Medical%20AI%20%7C%20Domain%20Adaptation%20%7C%20LLM%2FRAG%20Systems&descAlignY=57&descSize=17&descColor=1f3b45" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:f4f3ee,55:b1ada1,100:0d1b2a&height=210&section=header&text=Servas%20Adolph&fontSize=52&fontColor=0d1b2a&animation=fadeIn&fontAlignY=36&desc=PhD%20Researcher%20in%20Domain%20Adaptation%20for%20Medical%20AI%20%7C%20LLM%2FRAG%20Systems&descAlignY=57&descSize=17&descColor=1f3b45" />
 
 <p align="center">
   <strong>PhD Researcher in Future Convergence Technology / Big Data Engineering</strong><br>
@@ -8,6 +8,9 @@
 <p align="center">
   <a href="https://servasadolph.github.io">
     <img src="https://img.shields.io/badge/Portfolio-servasadolph.github.io-0d1b2a?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio">
+  </a>
+  <a href="https://servasadolph.github.io/cv-viewer/">
+    <img src="https://img.shields.io/badge/CV-View%20CV-5a5f5b?style=flat-square" alt="View CV">
   </a>
   <a href="mailto:servasadolph@sch.ac.kr">
     <img src="https://img.shields.io/badge/University%20Email-servasadolph%40sch.ac.kr-1f3b45?style=flat-square&logo=gmail&logoColor=white" alt="University email">
@@ -27,9 +30,9 @@
 
 ## About
 
-I am a PhD researcher in the Department of Future Convergence Technology / Big Data Engineering at Soonchunhyang University, South Korea. My work focuses on AI for healthcare, especially medical image analysis, domain adaptation, multimodal report generation, and practical LLM/RAG systems.
+I am a PhD researcher in the Department of Future Convergence Technology / Big Data Engineering at Soonchunhyang University, South Korea, developing robust AI systems for healthcare. My primary research focuses on domain adaptation for medical imaging, helping models generalize across hospitals, imaging devices, clinical environments, and patient populations.
 
-My research goal is to build AI systems that remain useful outside a single controlled dataset. I focus on models that can generalize across hospitals, imaging devices, and patient populations, with long-term interest in practical healthcare tools for Tanzania and other low-resource settings.
+I also work on multimodal clinical report generation and grounded LLM/RAG systems, with a long-term interest in practical healthcare tools for Tanzania and other low-resource settings.
 
 ---
 
@@ -50,6 +53,8 @@ My research goal is to build AI systems that remain useful outside a single cont
 ---
 
 ## Selected Publications
+
+[View the full publication list on my portfolio](https://servasadolph.github.io/publications/)
 
 1. **Pancreas Segmentation Using a Two-Stage Pipeline of Faster R-CNN and TransUNet**
    *Applied Sciences*, 2026. [DOI](https://doi.org/10.3390/app16125764)
@@ -74,7 +79,7 @@ My research goal is to build AI systems that remain useful outside a single cont
 |---|---:|---|
 | **Domain Adaptation in Medical AI** | 2026 - Present | Transfer learning and domain adaptation methods for robust medical AI across clinical sites. |
 | **Medical Report Generator** | 2026 - Present | Multimodal clinical report generation for blood-smear analysis and decision-support workflows. |
-| **Project LITE: Light-based Salmonella Detection** | 2026, completed | FLOuRISH group innovation project proposing a rinsable fluorescence sensor spray for early Salmonella screening on plants, with my contribution focused on AI-based before/after image comparison, hotspot detection, signal scoring, and PASS/HOLD/ISOLATE decision support. |
+| **Project LITE: Light-based Identification of Targeted Salmonella for Early Detection** | 2026, completed | FLOuRISH team project proposing a rinsable DNA-aptamer fluorescence spray for early Salmonella screening on tomato plants. My contribution was designing the proposed image-analysis workflow for before/after comparison, hotspot detection, signal scoring, and PASS/HOLD/ISOLATE decision support. |
 | **Matokeo Yangu** | 2026, completed | Bilingual platform helping Tanzanian students check exam results and receive AI-guided university and career advice. |
 | **WBC Detection & Classification** | 2021.09 - 2024, completed | Automated white blood cell detection, counting, and classification using YOLO and Vision Transformers. |
 
@@ -118,13 +123,6 @@ Received during the FLOuRISH Academic Entrepreneurship Global Program 2026 in Ja
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,pytorch,fastapi,react&theme=dark" alt="Python, PyTorch, FastAPI, React" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Medical%20AI-Healthcare%20Models-0d1b2a?style=flat-square" alt="Medical AI">
-  <img src="https://img.shields.io/badge/Domain%20Adaptation-Cross--hospital%20Generalization-1f3b45?style=flat-square" alt="Domain Adaptation">
-  <img src="https://img.shields.io/badge/Computer%20Vision-YOLO%20%7C%20ViT-4f6f73?style=flat-square" alt="Computer Vision">
-  <img src="https://img.shields.io/badge/LLM%2FRAG-Grounded%20AI%20Systems-5a5f5b?style=flat-square" alt="LLM and RAG">
 </p>
 
 ---
